@@ -34,9 +34,10 @@
 <nav class="sections" aria-label="Sections"><div class="wrap"><a href="/">Latest</a><a href="/crypto/">Crypto</a><a href="/markets/">Markets</a><a href="/tech/">Tech &amp; AI</a><a href="/economy/">Economy</a><a href="/your-money/">Your Money</a><a href="/about/">About</a></div></nav>
 <main class="page"><h1>Privacy</h1>
 <p>Last updated: December 28, 2026</p>
-<p>This site does not use accounts, cookies for tracking, or advertising trackers, and we do not collect personal information when you read it.</p>
+<p>This site does not use accounts, tracking cookies or advertising trackers.</p>
+<p>We count visits with <a href="https://www.goatcounter.com/privacy"><u>GoatCounter</u></a>, a privacy-friendly counter. It shows us totals such as which pages were read, which site or link visitors came from, and their country, language, browser, operating system and screen size. It uses no cookies. Your IP address and browser details are used briefly, for up to 8 hours in memory, to avoid counting the same visit twice and to work out your country, and your IP address is not stored.</p>
 <p>Fonts are loaded from Google Fonts, which may receive your IP address as part of delivering them. The site is hosted on GitHub Pages, which may keep standard server logs.</p>
-<p>If we add a newsletter, analytics or advertising later, we will update this page first.</p>
+<p>If we add a newsletter or advertising later, we will update this page first.</p>
 <p>Questions: bagholderbeacon@protonmail.com</p>
 </main>
 <section class="follow"><div class="wrap">
@@ -53,5 +54,6 @@
 document.getElementById('today').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
 for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Link copied'}catch(err){b.textContent=b.dataset.copy}});
 </script>
+<script data-goatcounter="https://bagholderbeacon.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

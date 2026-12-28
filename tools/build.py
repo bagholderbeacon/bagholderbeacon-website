@@ -28,6 +28,8 @@ SECTIONS = {"crypto": "Crypto", "markets": "Markets", "tech": "Tech & AI",
 X_URL = "https://x.com/BagholderBeacon"
 IG_URL = "https://www.instagram.com/bagholderbeacon/"
 FB_URL = "https://www.facebook.com/search/top?q=The%20Bagholder%20Beacon"
+# Visitor counter (cookie-free). Dashboard: https://bagholderbeacon.goatcounter.com
+GOATCOUNTER = "https://bagholderbeacon.goatcounter.com/count"
 TICKER = ["<b>BTC</b> down, emotionally", "<b>ETH</b> No. 2, somehow",
           "<b>Breadsticks</b> +40% YTD", "<b>Hope</b> under Fed review"]
 e = html.escape
@@ -114,6 +116,7 @@ def page(title, body, *, desc, path, image=None, active="", kind="website", extr
 document.getElementById('today').textContent=new Date().toLocaleDateString('en-US',{{weekday:'long',month:'long',day:'numeric',year:'numeric'}});
 for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Link copied'}}catch(err){{b.textContent=b.dataset.copy}}}});
 </script>
+<script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
@@ -179,9 +182,10 @@ ABOUT = """<main class="page"><h1>About the Beacon</h1>
 
 PRIVACY = """<main class="page"><h1>Privacy</h1>
 <p>Last updated: {date}</p>
-<p>This site does not use accounts, cookies for tracking, or advertising trackers, and we do not collect personal information when you read it.</p>
+<p>This site does not use accounts, tracking cookies or advertising trackers.</p>
+<p>We count visits with <a href="https://www.goatcounter.com/privacy"><u>GoatCounter</u></a>, a privacy-friendly counter. It shows us totals such as which pages were read, which site or link visitors came from, and their country, language, browser, operating system and screen size. It uses no cookies. Your IP address and browser details are used briefly, for up to 8 hours in memory, to avoid counting the same visit twice and to work out your country, and your IP address is not stored.</p>
 <p>Fonts are loaded from Google Fonts, which may receive your IP address as part of delivering them. The site is hosted on GitHub Pages, which may keep standard server logs.</p>
-<p>If we add a newsletter, analytics or advertising later, we will update this page first.</p>
+<p>If we add a newsletter or advertising later, we will update this page first.</p>
 <p>Questions: bagholderbeacon@protonmail.com</p>
 </main>"""
 
