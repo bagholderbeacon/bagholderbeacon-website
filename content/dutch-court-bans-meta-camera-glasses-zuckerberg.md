@@ -18,5 +18,3 @@ A fictional Meta spokesperson said the company respects privacy, and listed seve
 The court asked that all recordings be deleted. In this story, the company agreed, and asked whether the court would like to see them first.
 
 At press time, the judge had bought a hat.
-
-Photo of Mark Zuckerberg: Jeff Sainlar/Meta, CC BY-SA 4.0. Glasses: CCadio, CC BY 4.0. Both via Wikimedia Commons, cropped. This collage is shared under CC BY-SA 4.0.

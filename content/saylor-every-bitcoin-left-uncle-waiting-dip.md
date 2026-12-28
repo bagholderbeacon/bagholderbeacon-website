@@ -16,5 +16,3 @@ His fictional nephew, Kyle, said the family had stopped bringing it up at dinner
 The last new Bitcoin is expected in about the year 2140. Dunleavy said that gives him plenty of time.
 
 At press time, Bitcoin had dipped, and Dunleavy was waiting for it to dip properly.
-
-Photo of Michael Saylor: ReasonTV, CC BY 3.0, via Wikimedia Commons, cropped.
