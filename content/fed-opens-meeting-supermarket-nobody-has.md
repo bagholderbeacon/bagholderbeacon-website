@@ -5,6 +5,7 @@ date: 2026-12-31
 image: fedsupermarket
 deck: The meeting then moved to a lunch you paid for.
 draft: yes
+ticker: Supermarkets | still a rumor at the Fed
 ---
 WASHINGTON — In this satirical report, a Federal Reserve meeting on the cost of living opened with a simple question: had anyone in the room been to a supermarket?
 

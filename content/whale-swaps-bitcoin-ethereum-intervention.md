@@ -4,6 +4,7 @@ order: 125
 date: 2026-12-29
 image: whaleintervention
 deck: They hid his Ethereum wallet and made him some soup.
+ticker: ETH | up one whale
 ---
 NEW YORK — In this satirical report, friends of a large crypto holder staged an intervention after he reportedly moved hundreds of millions of dollars out of Bitcoin and into Ethereum.
 

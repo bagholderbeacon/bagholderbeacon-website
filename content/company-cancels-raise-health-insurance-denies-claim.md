@@ -4,6 +4,7 @@ order: 129
 date: 2026-12-29
 image: raiseinsurance
 deck: Your neck was fine when you applied.
+ticker: Your raise | denied by insurance
 ---
 CHICAGO — In this satirical report, a worker who gave up a pay rise so his company could cover rising health insurance costs has had his first claim denied.
 
