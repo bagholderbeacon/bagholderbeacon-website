@@ -4,6 +4,7 @@ order: 132
 date: 2026-12-29
 image: festivuswaste
 deck: Plus wine moms, a bobsled plan and a Slovenian line dance. You paid for all four.
+ticker: Beagles | on a $2 million diet
 ---
 WASHINGTON — In this satirical report, taxpayers have learned what their money bought this year, thanks to the yearly Festivus list of government waste.
 

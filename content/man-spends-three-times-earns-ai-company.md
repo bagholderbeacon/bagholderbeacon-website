@@ -4,6 +4,7 @@ order: 131
 date: 2026-12-29
 image: aicompanyloan
 deck: He's now worth $1.25 trillion.
+ticker: AI | spends 3x its salary
 ---
 SAN FRANCISCO — In this satirical report, a man who spends about three times what he earns has told his worried bank manager to relax, because he is "basically an AI company."
 

@@ -11,6 +11,7 @@ Article file format:
     date: YYYY-MM-DD
     image: name of a picture in static/img (without .jpg); og-<name>.jpg is the share preview
     deck: one-line summary (optional)
+    ticker: Label | short joke   (feeds the black banner at the top of every page)
     draft: yes   (optional: skipped when building)
     ---
     Paragraphs separated by blank lines.
@@ -30,8 +31,8 @@ IG_URL = "https://www.instagram.com/bagholderbeacon/"
 FB_URL = "https://www.facebook.com/search/top?q=The%20Bagholder%20Beacon"
 # Visitor counter (cookie-free). Dashboard: https://bagholderbeacon.goatcounter.com
 GOATCOUNTER = "https://bagholderbeacon.goatcounter.com/count"
-TICKER = ["<b>BTC</b> down, emotionally", "<b>ETH</b> No. 2, somehow",
-          "<b>Breadsticks</b> +40% YTD", "<b>Hope</b> under Fed review"]
+TICKER_SIZE = 4  # lines in the top banner
+TICKER_HTML = ""  # filled in by main()
 e = html.escape
 
 
@@ -51,6 +52,21 @@ def load():
     # newest first; within a day, keep file order stable by title
     arts.sort(key=lambda a: (a["dt"], int(a.get("order", "0"))), reverse=True)
     return arts
+
+
+def ticker(arts):
+    """Banner lines: the newest story with a ticker from each section, up to TICKER_SIZE."""
+    picks = {}
+    for a in arts:
+        if a.get("ticker"):
+            picks.setdefault(a["section"], a)
+    chosen = list(picks.values())[:TICKER_SIZE]
+    chosen.sort(key=lambda a: list(SECTIONS).index(a["section"]))
+    lines = []
+    for a in chosen:
+        label, _, text = (x.strip() for x in a["ticker"].partition("|"))
+        lines.append(f'<a href="{url(a)}"><b>{e(label)}</b> {e(text)}</a>')
+    return " &nbsp;·&nbsp; ".join(lines)
 
 
 def url(a):
@@ -92,7 +108,7 @@ def page(title, body, *, desc, path, image=None, active="", kind="website", extr
 <link rel="stylesheet" href="/style.css">
 {extra_head}</head>
 <body>
-<div class="strip"><div class="wrap"><span class="ticker">{' &nbsp;·&nbsp; '.join(TICKER)}</span><span>Satire. Not financial advice. Obviously.</span></div></div>
+<div class="strip"><div class="wrap"><span class="ticker">{TICKER_HTML}</span><span>Satire. Not financial advice. Obviously.</span></div></div>
 <header class="mast"><div class="wrap">
  <span class="date" id="today"></span>
  <a href="/" class="logo" aria-label="{NAME} home"><img src="/img/logo-lockup-black.png" alt="{NAME}" width="800" height="292"></a>
@@ -191,7 +207,11 @@ PRIVACY = """<main class="page"><h1>Privacy</h1>
 
 
 def main():
+    global TICKER_HTML
     arts = load()
+    TICKER_HTML = ticker(arts)
+    if not any(a.get("ticker") for a in arts if a["dt"] == arts[0]["dt"]):
+        print("NOTE: no story from the newest day has a ticker line, so the top banner is going stale.")
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
