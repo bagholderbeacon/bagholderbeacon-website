@@ -48,5 +48,6 @@
 document.getElementById('today').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
 for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Link copied'}catch(err){b.textContent=b.dataset.copy}});
 </script>
+<script data-goatcounter="https://bagholderbeacon.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
