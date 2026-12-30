@@ -4,7 +4,6 @@ order: 111
 date: 2026-12-31
 image: fedminutes
 deck: The vote was unanimous. You were not at the meeting.
-draft: yes
 ticker: Your money | too much, says Fed
 ---
 WASHINGTON — The Federal Reserve has published the minutes of its December meeting, at which officials voted 12-0 to raise interest rates. In this satirical report, the document confirms that the problem was you.
