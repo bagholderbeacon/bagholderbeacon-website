@@ -1,9 +1,8 @@
 title: Wall Street predicts stocks will go up in 2027, happens to have some for sale
 section: markets
 order: 139
-date: 2027-01-01
+date: 2026-12-30
 image: wallstsale2027
-draft: yes
 deck: The guy selling umbrellas says it's going to rain.
 ---
 NEW YORK — In this satirical report, Wall Street's biggest banks have released their forecasts for 2027, and by a remarkable coincidence, all of them say you should buy stocks.

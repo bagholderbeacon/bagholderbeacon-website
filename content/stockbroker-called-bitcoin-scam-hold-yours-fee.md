@@ -1,9 +1,8 @@
 title: Stockbroker who called Bitcoin a scam gets permission to hold yours for a small fee
 section: crypto
 order: 138
-date: 2027-01-01
+date: 2026-12-30
 image: stockbrokerfee
-draft: yes
 deck: Two years ago he wouldn't hold the door for it.
 ---
 NEW YORK — In this satirical report, a fictional Wall Street stockbroker who spent a decade calling Bitcoin a scam is now very excited to hold yours, for a small fee.

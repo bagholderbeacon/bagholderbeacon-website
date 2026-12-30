@@ -1,9 +1,8 @@
 title: Woman does jobs of five laid-off coworkers, boss gives AI employee of the month
 section: tech
 order: 144
-date: 2027-01-01
+date: 2026-12-30
 image: aiemployeemonth
-draft: yes
 deck: The AI didn't even say thank you.
 ---
 ATLANTA — In this satirical report, a fictional office worker who quietly took on the work of five laid-off coworkers has watched her boss hang an employee of the month plaque over a laptop.

@@ -1,9 +1,8 @@
 title: Boss replaces worker with AI, begs him to come back, gets his AI voicemail
 section: tech
 order: 143
-date: 2027-01-01
+date: 2026-12-30
 image: aivoicemail
-draft: yes
 deck: Dave's AI wants a raise.
 ---
 PHOENIX — In this satirical report, a fictional boss who replaced a worker with AI has called to beg him to come back, only to reach an AI voicemail.

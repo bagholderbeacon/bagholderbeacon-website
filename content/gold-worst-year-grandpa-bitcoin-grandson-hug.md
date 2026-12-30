@@ -1,9 +1,8 @@
 title: Gold has its worst year since 2013, Grandpa and his Bitcoin grandson finally hug
 section: crypto
 order: 137
-date: 2027-01-01
+date: 2026-12-30
 image: goldgrandpa
-draft: yes
 deck: Grandma is just glad they stopped arguing at dinner.
 ---
 DES MOINES, Iowa — In this satirical report, a family's long-running dinner table war ended in tears this week, after gold had its worst year since 2013, falling about 17%.

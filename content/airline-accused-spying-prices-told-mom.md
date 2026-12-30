@@ -1,9 +1,8 @@
 title: Airline accused of spying on you to set prices, sees you just told Mom you're coming
 section: your-money
 order: 141
-date: 2027-01-01
+date: 2026-12-30
 image: airlinespying
-draft: yes
 deck: Next time just show up. It's cheaper.
 ---
 DALLAS — In this satirical report, travellers are learning to keep their holiday plans secret, after a lawsuit accused an airline of using customers' personal data to set fares. The airline denies it.

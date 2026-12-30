@@ -1,9 +1,8 @@
 title: One in three holiday deals found to be fake, wife still says she saved you $600
 section: your-money
 order: 140
-date: 2027-01-01
+date: 2026-12-30
 image: fakedeals
-draft: yes
 deck: We saved so much we're eating cereal until March.
 ---
 COLUMBUS, Ohio — In this satirical report, a fictional husband has been told his wife saved $600 over the holidays, even after a study found that one in three holiday deals weren't real discounts.

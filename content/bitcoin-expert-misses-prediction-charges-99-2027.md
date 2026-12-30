@@ -1,9 +1,8 @@
 title: Bitcoin expert misses 2026 prediction by $200,000, charges $99 for his 2027 one
 section: crypto
 order: 136
-date: 2027-01-01
+date: 2026-12-30
 image: btcexpert2027
-draft: yes
 deck: Last year's one was guaranteed too.
 ---
 MIAMI — In this satirical report, a fictional crypto forecaster who promised Bitcoin would hit $250,000 in 2026 has launched his 2027 prediction, now available for $99.

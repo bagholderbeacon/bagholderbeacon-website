@@ -1,9 +1,8 @@
 title: Hacker robs Google on Christmas Eve, now getting ads for ski masks
 section: tech
 order: 142
-date: 2027-01-01
+date: 2026-12-30
 image: googleskimask
-draft: yes
 deck: He clicked accept all cookies.
 ---
 MOUNTAIN VIEW, Calif. — In this satirical report, the person who broke into Google over Christmas is now being shown targeted ads for ski masks, crowbars and getaway vans.
