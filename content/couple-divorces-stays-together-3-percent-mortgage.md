@@ -1,9 +1,8 @@
 title: Couple divorces, stays together for the 3% mortgage
 section: your-money
 order: 152
-date: 2026-12-31
+date: 2027-01-01
 image: mortgage3pct
-draft: yes
 ticker: Mortgages | Divorced, still roommates
 deck: She got the house. He also got the house.
 ---

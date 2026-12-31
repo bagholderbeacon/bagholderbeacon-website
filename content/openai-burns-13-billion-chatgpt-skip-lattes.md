@@ -1,9 +1,8 @@
 title: OpenAI burns $13.5 billion in three months, ChatGPT tells it to skip the lattes
 section: tech
 order: 151
-date: 2026-12-31
+date: 2027-01-01
 image: openailattes
-draft: yes
 ticker: OpenAI | Told to skip lattes
 deck: It also suggested moving back in with Microsoft.
 ---

@@ -1,9 +1,8 @@
 title: Companies raise prices because everyone else is, boss says that's no reason to raise your pay
 section: economy
 order: 150
-date: 2026-12-31
+date: 2027-01-01
 image: raiseprices
-draft: yes
 ticker: Prices | Up. Your pay: no
 deck: He did offer everyone a pizza, but the price went up.
 ---

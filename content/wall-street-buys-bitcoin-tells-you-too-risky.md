@@ -1,9 +1,8 @@
 title: Wall Street buys $450 million of Bitcoin in three days, tells you it's too risky
 section: crypto
 order: 148
-date: 2026-12-31
+date: 2027-01-01
 image: wallsttoorisky
-draft: yes
 ticker: Bitcoin | Too risky for you
 deck: It's only risky when you buy it.
 ---
