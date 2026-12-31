@@ -1,9 +1,8 @@
 title: Million people hold it for nine hours in Times Square, ball isn't the only thing that drops
 section: your-money
 order: 145
-date: 2027-01-01
+date: 2026-12-31
 image: nyetimessquare
-draft: yes
 deck: Plus a $399 chicken dinner, a $699 nap and an altcoin holder looking for the bottom.
 ---
 NEW YORK — In this satirical report, New Year's Eve in America has once again proved to be the most expensive way to be uncomfortable.
