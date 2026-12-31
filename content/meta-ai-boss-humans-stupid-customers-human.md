@@ -3,6 +3,7 @@ section: tech
 order: 146
 date: 2026-12-31
 image: metahumans
+ticker: Meta | AI boss meets customers
 deck: The apology was written by a human, so expect some mistakes.
 ---
 MENLO PARK, Calif. — In this satirical report, Meta's marketing team has spent the week explaining to its AI chief that every single one of the company's paying customers is, in fact, a human.

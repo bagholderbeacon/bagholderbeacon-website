@@ -4,6 +4,7 @@ order: 151
 date: 2026-12-31
 image: openailattes
 draft: yes
+ticker: OpenAI | Told to skip lattes
 deck: It also suggested moving back in with Microsoft.
 ---
 SAN FRANCISCO — In this satirical report, OpenAI asked its own chatbot for budgeting tips after reportedly burning through $13.5 billion in three months, and got the same advice it gives everyone else.

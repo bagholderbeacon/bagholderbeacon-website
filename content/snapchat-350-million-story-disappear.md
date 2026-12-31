@@ -3,6 +3,7 @@ section: tech
 order: 147
 date: 2026-12-31
 image: snapchat350
+ticker: Snapchat | $350M, gone in 24h
 deck: It then took a screenshot of the judge and got caught.
 ---
 SANTA MONICA, Calif. — In this satirical report, Snapchat's parent company has agreed to pay around $350 million to settle claims from dozens of states over child safety, and has asked whether the whole thing could vanish after 24 hours like everything else on the app.

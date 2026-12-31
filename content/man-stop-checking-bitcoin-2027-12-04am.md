@@ -4,6 +4,7 @@ order: 153
 date: 2027-01-01
 image: stopchecking
 draft: yes
+ticker: Bitcoin | Resolution lasts 4 minutes
 deck: He was only checking the time.
 ---
 NEW YORK — In this satirical report, a fictional Bitcoin holder who made a New Year's resolution to stop checking the price lasted four full minutes into 2027.

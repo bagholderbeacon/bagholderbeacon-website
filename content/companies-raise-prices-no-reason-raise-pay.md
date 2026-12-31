@@ -4,6 +4,7 @@ order: 150
 date: 2026-12-31
 image: raiseprices
 draft: yes
+ticker: Prices | Up. Your pay: no
 deck: He did offer everyone a pizza, but the price went up.
 ---
 CHICAGO — In this satirical report, companies across America have announced price rises for 2027, explaining that everyone else is doing it, a reason that does not apply to wages.

@@ -4,6 +4,7 @@ order: 148
 date: 2026-12-31
 image: wallsttoorisky
 draft: yes
+ticker: Bitcoin | Too risky for you
 deck: It's only risky when you buy it.
 ---
 NEW YORK — In this satirical report, Wall Street has spent the holidays quietly buying Bitcoin while advising everyone else to stay far away from it.

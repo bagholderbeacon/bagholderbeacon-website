@@ -4,6 +4,7 @@ order: 149
 date: 2026-12-31
 image: homerobot
 draft: yes
+ticker: Robots | Learns "in a minute"
 deck: Plus the robot meets the mother-in-law, and finds a sock it can't unsee.
 ---
 PALO ALTO, Calif. — In this satirical report, the first home robots have started arriving in American homes, and they are already learning the wrong things.

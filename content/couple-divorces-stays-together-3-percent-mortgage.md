@@ -4,6 +4,7 @@ order: 152
 date: 2026-12-31
 image: mortgage3pct
 draft: yes
+ticker: Mortgages | Divorced, still roommates
 deck: She got the house. He also got the house.
 ---
 PHOENIX — In this satirical report, a fictional couple has finalized their divorce and agreed to keep living together, because neither of them is willing to give up their 3% mortgage.
