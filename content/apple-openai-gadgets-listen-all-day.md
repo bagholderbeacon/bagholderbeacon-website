@@ -3,7 +3,6 @@ section: tech
 order: 160
 date: 2027-01-01
 image: listeninggadget
-draft: yes
 ticker: Gadgets | Finally, a listener
 deck: He did hear the fridge open from upstairs.
 ---

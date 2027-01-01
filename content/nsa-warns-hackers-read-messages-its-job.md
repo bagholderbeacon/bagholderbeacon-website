@@ -3,7 +3,6 @@ section: tech
 order: 161
 date: 2027-01-01
 image: nsajob
-draft: yes
 ticker: NSA | That's our job
 deck: It would also like everyone to speak up a little.
 ---

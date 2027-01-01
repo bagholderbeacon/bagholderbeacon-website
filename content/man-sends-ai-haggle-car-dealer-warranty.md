@@ -3,7 +3,6 @@ section: tech
 order: 159
 date: 2027-01-01
 image: aicardealer
-draft: yes
 ticker: AI | Bought the warranty
 deck: He paid extra for the undercoating.
 ---
