@@ -3,7 +3,6 @@ section: crypto
 order: 156
 date: 2027-01-01
 image: uncledave
-draft: yes
 ticker: Betting | Uncle Dave's odds
 deck: The best man has $500 on the cake lasting longer.
 ---

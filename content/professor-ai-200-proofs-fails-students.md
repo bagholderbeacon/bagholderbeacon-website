@@ -3,7 +3,6 @@ section: tech
 order: 157
 date: 2027-01-01
 image: aiprofessor
-draft: yes
 ticker: College | Rules for thee
 deck: She got an A. They got a meeting.
 ---

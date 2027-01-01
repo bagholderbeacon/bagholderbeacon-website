@@ -3,7 +3,6 @@ section: tech
 order: 158
 date: 2027-01-01
 image: linkedin227k
-draft: yes
 ticker: LinkedIn | 227,000 thrilled people
 deck: Here's what getting laid off taught me about B2B sales.
 ---
