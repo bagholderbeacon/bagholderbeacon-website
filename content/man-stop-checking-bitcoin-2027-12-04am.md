@@ -3,7 +3,6 @@ section: crypto
 order: 153
 date: 2027-01-01
 image: stopchecking
-draft: yes
 ticker: Bitcoin | Resolution lasts 4 minutes
 deck: He was only checking the time.
 ---
