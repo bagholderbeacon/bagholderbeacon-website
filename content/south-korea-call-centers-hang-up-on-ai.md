@@ -3,7 +3,6 @@ section: tech
 order: 166
 date: 2027-01-02
 image: hangupai
-draft: yes
 ticker: AI | Wants your manager
 deck: The manager is also AI.
 ---

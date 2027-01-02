@@ -3,7 +3,6 @@ section: tech
 order: 165
 date: 2027-01-02
 image: clauderash
-draft: yes
 ticker: Claude | Hopes it clears up
 deck: They recommend keeping it dry.
 ---

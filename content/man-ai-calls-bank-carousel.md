@@ -3,7 +3,6 @@ section: tech
 order: 164
 date: 2027-01-02
 image: aicalls
-draft: yes
 ticker: AI | On hold with itself
 deck: Plus his AI calls his mother, the cable company and, finally, his wife.
 ---
